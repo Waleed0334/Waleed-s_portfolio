@@ -627,3 +627,42 @@ footer {
     }
 
 }
+
+/* ===== Dynamic CMS Status, Empty & Experience Lists ===== */
+.portfolio-status-banner {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    z-index: 1050;
+    background: rgba(17, 17, 17, 0.92);
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    border: 1px solid rgba(255, 180, 0, 0.6);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+}
+
+.portfolio-status-loading {
+    border-color: rgba(255, 180, 0, 0.5);
+}
+
+.portfolio-status-error {
+    border-color: #dc3545;
+}
+
+.portfolio-empty-state {
+    color: #666;
+    font-size: 15px;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.experience-responsibilities {
+    text-align: left;
+    margin: 10px 0 0 18px;
+    font-size: 14px;
+    line-height: 1.5;
+}

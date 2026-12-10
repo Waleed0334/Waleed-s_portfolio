@@ -1,0 +1,6 @@
+# Generated Netlify runtime config (built from Netlify environment variables)
+portfolio-config.js
+.env
+.env.*
+.DS_Store
+Thumbs.db

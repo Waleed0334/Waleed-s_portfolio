@@ -16,7 +16,7 @@ function scrollToSection(sectionId) {
 // =====================================
 const changingTextElement = document.getElementById("changing-role");
 
-const roles = [
+let roles = [
     "Data Scientist",
     "Web Developer",
     "C Programmer",
@@ -24,6 +24,16 @@ const roles = [
 ];
 
 let roleIndex = 0;
+
+window.updateDynamicRoles = function (nextRoles) {
+    if (Array.isArray(nextRoles) && nextRoles.length > 0) {
+        roles = nextRoles.filter((r) => typeof r === "string" && r.trim().length > 0);
+        roleIndex = 0;
+        if (changingTextElement && roles.length > 0) {
+            changingTextElement.textContent = roles[0];
+        }
+    }
+};
 
 function changeRoleText() {
 
